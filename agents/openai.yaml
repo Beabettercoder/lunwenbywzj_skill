@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grounded Thesis DOCX"
+  short_description: "Generate, polish, and audit a grounded thesis DOCX."
+  default_prompt: "Use $grounded-thesis-docx to generate a grounded Chinese thesis DOCX from a real code project, school template, and report materials, then run safe AIGC polish and auto-review."
